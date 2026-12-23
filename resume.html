@@ -27,9 +27,10 @@
         <span class="eyebrow">Experience &amp; capabilities</span>
         <h1>Program leadership with an engineer’s curiosity.</h1>
         <p class="page-lede">I combine technical program management, applied machine learning, responsible-AI practice, and clear communication to move complex work toward measurable, human-centered outcomes.</p>
+        <p class="page-lede">Data Scientist and Machine Learning Engineer combining statistical modeling, NLP, computer vision, and cloud ML with technical program management at Microsoft. Builds production AI automation and human-centered RAG systems with grounded responses, evidence-based evaluation, human approval, and operational reliability across security and incident response work.</p>
         <div class="hero-actions">
-          <a class="button" href="assets/OlubunmiOlarinde_Resume_M4.pdf" target="_blank" rel="noopener noreferrer">View resume PDF</a>
-          <a class="button secondary" href="assets/OlubunmiOlarinde_Resume_M4.pdf" download>Download resume</a>
+          <a class="button" href="assets/OlubunmiOlarinde_Resume_M6.pdf" target="_blank" rel="noopener noreferrer">View resume PDF</a>
+          <a class="button secondary" href="assets/OlubunmiOlarinde_Resume_M6.pdf" download>Download resume</a>
           <a class="button secondary" href="https://www.linkedin.com/in/olubunmi-olarinde-b153ba186/" target="_blank" rel="noopener noreferrer">View LinkedIn</a>
         </div>
       </div>
@@ -41,13 +42,16 @@
           <div class="resume-block">
             <span class="eyebrow">Core skills</span>
             <h2>Capabilities</h2>
-            <h3>Program &amp; product</h3>
-            <p class="muted">Requirements scoping, validation plans, evaluation rubrics, go/no-go criteria, risk management, status reporting, cross-functional coordination, technical documentation.</p>
+            <h3>Languages &amp; analytics</h3>
+            <p class="muted">Python, R, SQL, HTML/CSS; statistical modeling, experimentation, feature engineering, EDA; Power BI, Tableau, Plotly, Matplotlib, and Seaborn.</p>
             <h3>ML &amp; AI</h3>
-            <p class="muted">GenAI and LLM pipelines, RAG, NLP, computer vision, deep learning, experimentation, feature engineering, evaluation, responsible AI.</p>
-            <h3>Platforms &amp; tools</h3>
+            <p class="muted">PyTorch, scikit-learn, TensorFlow/Keras, Hugging Face Transformers, Sentence Transformers, FAISS, NLP, computer vision, RAG, llama.cpp, grounding, citation validation, abstention, and prompt-injection defenses.</p>
+            <h3>Cloud &amp; engineering</h3>
+            <p class="muted">Azure Logic Apps, Azure OpenAI, Service Bus, managed identities, Azure Monitor, Application Insights, KQL; AWS SageMaker, S3, Lambda, Step Functions, EC2, IAM, Model Monitor; Streamlit, Git/GitHub, Azure DevOps, and Docker.</p>
+            <h3>Program delivery</h3>
+            <p class="muted">Requirements scoping, process mapping, validation plans, AI scoring rubrics, go/no-go criteria, phased rollout gates, Scrum, stakeholder coordination, operational runbooks, incident response, GitHub Copilot, Microsoft 365 Copilot, Teams, and SharePoint.</p>
             <ul class="tag-list">
-              <li>Python</li><li>SQL</li><li>PyTorch</li><li>Scikit-learn</li><li>Hugging Face</li><li>AWS</li><li>Azure</li><li>Power BI</li><li>Git</li>
+              <li>Python</li><li>SQL</li><li>PyTorch</li><li>RAG</li><li>Hugging Face</li><li>AWS</li><li>Azure</li><li>Power BI</li><li>Git</li>
             </ul>
           </div>
         </aside>
@@ -60,16 +64,20 @@
             <article class="timeline-item">
               <div class="role-heading">
                 <h3>Technical Program Manager Fellow</h3>
-                <time datetime="2026-05">May 2026 – Present</time>
+                <time datetime="2026-05">May 2026 – December 2026</time>
               </div>
               <p class="organization">Microsoft</p>
               <ul>
-                <li>Guide AI-assisted workflow initiatives from requirements and technical planning through validation, operational readiness, and handoff.</li>
-                <li>Coordinate cross-functional partners, translate complex constraints into executable plans, and keep stakeholders aligned on risks, decisions, and next steps.</li>
-                <li>Develop structured evaluation frameworks, test matrices, scoring rubrics, and go/no-go criteria to make AI quality and readiness easier to assess.</li>
-                <li>Design human-in-the-loop review experiences and reliability safeguards that keep people in control of AI-assisted decisions.</li>
+                <li>Shipped and operated a production AppSec AI email-response agent that evaluated 1,100+ inbound messages over 10 weeks, filtering 89% as noise, meeting traffic, or out-of-scope content and routing qualifying cases to human review.</li>
+                <li>Sustained 99.7% critical-failure-free operation across 1,015 production runs through daily reliability reporting, a 15-minute trigger-health watchdog with auto-recovery, Azure Monitor alerts, a failure runbook, and automated regression testing.</li>
+                <li>Achieved 92% first-pass approval of AI drafts (34 of 37) by grounding responses in three authoritative SharePoint sources and labeling source coverage as supported, partial, or insufficient.</li>
+                <li>Enabled Teams approval for a network-private Logic App through managed identities and a Service Bus broker, eliminating shared keys, SAS tokens, and callback secrets while using deliberate at-most-once delivery to prevent duplicate replies.</li>
+                <li>Developed and published reusable Copilot-assisted SDL reconciliation prompts and runbooks that map assessment findings to Azure DevOps controls, preserve evidence, and separate read-only previews from explicitly approved updates.</li>
+                <li>Distinguished security-rescan scope changes and stale source snapshots from genuine regressions by comparing repository inventories, commit ancestry, and assessment provenance; translated High-severity findings into source-informed developer prompts with acceptance tests.</li>
+                <li>Led AI-assisted threat-model prereview integration and authored a design document and Validation Project Plan with a four-dimension weighted rubric, seven-case test matrix, and go/no-go checklist.</li>
+                <li>Mapped a privacy incident response lifecycle into a nine-stage process with named owners and completion criteria, plus start-to-finish flows for four common case types, from team SOPs and shadowing incident leads.</li>
+                <li>Extended an AI triage-agent concept with risk-based routing flags, SLA-driven reminders, versioned grounding sources, outcome definitions, and an evaluation-gated phased rollout; prepared review decks for incident response leads.</li>
               </ul>
-              <p class="muted">Confidential project names, internal architecture, operational data, and unpublished metrics are intentionally omitted.</p>
             </article>
 
             <article class="timeline-item">
@@ -79,23 +87,42 @@
               </div>
               <p class="organization">Eastern University</p>
               <ul>
-                <li>Support rolling graduate capstone cohorts by assessing responsible-AI artifacts and translating complex ethical and technical concepts into actionable feedback.</li>
-                <li>Maintain responsive student support while applying accessibility accommodations and consistent documentation standards.</li>
-                <li>Help students strengthen practical understanding of fairness, transparency, and responsible data use.</li>
+                <li>Served as assessment lead for approximately 100–125 students per cohort within rolling seven-week AI Ethics cohorts of 200–250 graduate students.</li>
+                <li>Maintained a 24–48-hour student-support SLA while assessing 300+ artifacts per cycle, applying accessibility accommodations and structured feedback on fairness, transparency, responsible data use, and documentation.</li>
               </ul>
             </article>
 
             <article class="timeline-item">
               <div class="role-heading">
                 <h3>Founder &amp; Lead ML Engineer</h3>
-                <time datetime="2025-06">Jun 2025 – Nov 2025</time>
+                <time datetime="2025-06">Jun 2025 – Nov 2025 · RAG update Sep 2026</time>
               </div>
               <p class="organization">Smart Sickle Cell Diary · Independent research</p>
               <ul>
-                <li>Built and deployed a Streamlit diary experience for symptom logging, reflection, and LLM-assisted insights.</li>
-                <li>Pivoted from symptom prediction toward a modular, cited RAG experience after identifying risks in minimizing patients’ lived experience.</li>
-                <li>Ran a 14-day mini-pilot with de-identified logs and improved onboarding through a how-to video and in-app guidance.</li>
+                <li>Built a Streamlit and Hugging Face Spaces symptom logger using 3,000 synthetic logs across 25 personas; benchmarked seven regressors and five emotion classifiers with TF-IDF and sentiment features.</li>
+                <li>Reduced pain-prediction MAE from 2.70 to 1.29 and improved R-squared from -0.29 to 0.53; increased emotion-classification accuracy from 34.7% to 82.9% and macro-F1 from 0.34 to 0.82 through feature-based upsampling on synthetic data.</li>
+                <li>Re-scoped predictive functionality to avoid minimizing patient experience, building a FAISS-backed RAG architecture that surfaces supportive Insight Cards with citations, transparent user controls, and CSV export.</li>
+                <li>Hardened RAG grounding with relevance-threshold abstention, source diversification, structured citation provenance, semantic-support checks, and prompt-injection boundaries around diary entries and retrieved content.</li>
+                <li>Created a nine-case synthetic evaluation set covering supported topics, unrelated queries, urgent-symptom scenarios, and injection attempts; ran a 14-day mini-pilot with real testers using de-identified logs and improved onboarding with video guidance and in-app tips.</li>
+                <li><a href="https://huggingface.co/spaces/olubunmiamoke/scd_mini_pilot" target="_blank" rel="noopener noreferrer">View the Hugging Face project</a></li>
               </ul>
+            </article>
+          </section>
+
+          <section class="resume-section" aria-labelledby="projects-heading">
+            <span class="eyebrow">Selected work</span>
+            <h2 id="projects-heading">Projects</h2>
+            <article class="card">
+              <h3>TriageGuard · Python, Streamlit</h3>
+              <p class="muted">Synthetic-data prototype for human-in-control privacy-incident triage with evidence and unknown handling, severity and routing suggestions, response clocks, reviewed communication drafts, audit exports, and approval invalidation when facts change.</p>
+            </article>
+            <article class="card">
+              <h3>Sentiment Analysis of Stock-Related News · NLP, Sentence Transformers, llama.cpp</h3>
+              <p class="muted">Benchmarked six NLP model variants for NASDAQ-equity news; selected the Sentence Transformer baseline (validation accuracy 0.62, F1 0.50) and built a quantized Llama pipeline producing structured JSON summaries of positive and negative events.</p>
+            </article>
+            <article class="card">
+              <h3>Scones Unlimited · AWS SageMaker, Lambda, Step Functions, S3</h3>
+              <p class="muted">Built a serverless image-classification pipeline chaining three Lambda functions for image retrieval, SageMaker inference, and confidence filtering; configured IAM roles and 100% inference capture to S3 for drift and endpoint-health analysis.</p>
             </article>
           </section>
 
@@ -106,7 +133,6 @@
               <div class="card"><h3>M.S., Data Science</h3><p class="muted">Eastern University</p></div>
               <div class="card"><h3>Postgraduate Certificate, AI/ML</h3><p class="muted">University of Texas at Austin</p></div>
               <div class="card"><h3>B.A., Music</h3><p class="muted">Obafemi Awolowo University</p></div>
-              <div class="card"><h3>Associate Degree, Music Technology</h3><p class="muted">The Polytechnic Ibadan</p></div>
             </div>
           </section>
 
@@ -114,11 +140,11 @@
             <span class="eyebrow">Credentials</span>
             <h2 id="certifications-heading">Certifications &amp; recognition</h2>
             <ul>
-              <li>Microsoft Certified: Azure Fundamentals (AZ-900)</li>
-              <li>Microsoft Certified: Azure AI Fundamentals (AI-900)</li>
-              <li>Google Data Analytics Professional Certificate</li>
-              <li>Udacity Nanodegrees: AI Programming with Python and Machine Learning Fundamentals</li>
-              <li>AWS &amp; Udacity AI/ML Scholar, 2023–2024</li>
+              <li>Microsoft Certified: Azure Fundamentals (AZ-900) · 2026</li>
+              <li>Microsoft Certified: Azure AI Fundamentals (AI-901) · 2026</li>
+              <li>Google Data Analytics Professional Certificate (Coursera) · 2026</li>
+              <li>Udacity Nanodegree: AI Programming with Python / ML Fundamentals · 2024</li>
+              <li>AWS &amp; Udacity AI/ML Scholar · 2023–2024</li>
             </ul>
           </section>
         </div>
