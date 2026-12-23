@@ -37,7 +37,7 @@
           <dt>My role</dt><dd>Founder &amp; Lead ML Engineer</dd>
           <dt>Focus</dt><dd>Responsible AI, NLP, RAG, product design</dd>
           <dt>Stack</dt><dd>Python, Streamlit, FAISS, Hugging Face</dd>
-          <dt>Validation</dt><dd>14-day mini-pilot with de-identified logs</dd>
+          <dt>Validation</dt><dd>Nine-case synthetic evaluation; 14-day mini-pilot with de-identified logs</dd>
         </dl>
       </div>
     </header>
@@ -64,12 +64,12 @@
           <article class="feature-card">
             <div class="card-number">V1 · Modeling</div>
             <h3>Predict pain and emotion</h3>
-            <p class="muted">The first version explored regression and classification over diary entries, benchmarking multiple models and visualizing pain–mood patterns.</p>
+            <p class="muted">The first version explored regression and classification with TF-IDF and sentiment features, using 3,000 synthetic logs across 25 personas. Pain-prediction MAE improved from 2.70 to 1.29 and R-squared from -0.29 to 0.53; emotion-classification accuracy rose from 34.7% to 82.9% and macro-F1 from 0.34 to 0.82 through feature-based upsampling on synthetic data.</p>
           </article>
           <article class="feature-card">
             <div class="card-number">V2 · Current</div>
-            <h3>Surface triggers and supportive actions</h3>
-            <p class="muted">The current experience uses trigger detection and cited RAG insights to amplify what users report, offer context-aware suggestions, and preserve user agency.</p>
+            <h3>Surface supportive insights</h3>
+            <p class="muted">The updated experience shifts away from symptom prediction to a FAISS-backed RAG architecture that surfaces supportive Insight Cards with citations, transparent user controls, and CSV export.</p>
           </article>
         </div>
         <div class="callout">
@@ -83,12 +83,25 @@
       <div class="container">
         <div class="section-heading">
           <div><span class="eyebrow">Approach</span><h2 id="approach-heading">A modular, explainable experience.</h2></div>
-          <p>Lightweight preprocessing, trigger detection, and retrieval work together to turn natural-language entries into clear Insight Cards.</p>
+          <p>Retrieval and evidence checks help turn natural-language entries into supportive Insight Cards while keeping users in control.</p>
         </div>
         <div class="grid-3">
           <article class="card"><div class="card-number">01</div><h3>Listen</h3><p class="muted">Capture free-text entries plus light structure without forcing lived experience into rigid categories.</p></article>
-          <article class="card"><div class="card-number">02</div><h3>Ground</h3><p class="muted">Retrieve from a curated SCD corpus and present supportive insights with citations and transparent controls.</p></article>
-          <article class="card"><div class="card-number">03</div><h3>Reflect</h3><p class="muted">Offer trigger patterns, optional charts, an insight archive, and CSV export for personal or provider conversations.</p></article>
+          <article class="card"><div class="card-number">02</div><h3>Ground</h3><p class="muted">Use relevance-threshold abstention, source diversification, structured citation provenance, and semantic-support checks to keep responses grounded in a curated SCD corpus.</p></article>
+          <article class="card"><div class="card-number">03</div><h3>Reflect</h3><p class="muted">Offer supportive insights, optional charts, an insight archive, and CSV export for personal or provider conversations.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tint" aria-labelledby="evaluation-heading">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow">Evaluation &amp; safeguards</span><h2 id="evaluation-heading">Test grounding, not just fluency.</h2></div>
+          <p>A nine-case synthetic evaluation set covered supported topics, unrelated queries, urgent-symptom scenarios, and injection attempts. Diary entries and retrieved content are treated as untrusted input at prompt-injection boundaries.</p>
+        </div>
+        <div class="callout">
+          <h3>Small pilot, careful claims</h3>
+          <p>The 14-day mini-pilot used real testers and de-identified logs. Model benchmark improvements above were measured on synthetic data; they are not clinical performance claims.</p>
         </div>
       </div>
     </section>
